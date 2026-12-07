@@ -1,6 +1,7 @@
 package ru.job4j.hql;
 
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.hibernate.Transaction;
@@ -13,7 +14,7 @@ import java.util.Collection;
 import java.util.function.Function;
 
 public class HbmRun implements Service {
-    public final static Logger LOGGER = Logger.getLogger(HbmRun.class.getName());
+    public final static Logger LOGGER = LoggerFactory.getLogger(HbmRun.class);
     private final StandardServiceRegistry registry = new StandardServiceRegistryBuilder()
             .configure().build();
     private final SessionFactory sf = new MetadataSources(registry)

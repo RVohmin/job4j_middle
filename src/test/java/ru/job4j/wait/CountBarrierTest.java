@@ -1,6 +1,6 @@
 package ru.job4j.wait;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 public class CountBarrierTest {
     @Test
